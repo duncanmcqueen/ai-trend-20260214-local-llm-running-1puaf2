@@ -1,0 +1,17 @@
+{
+  "project": "2026-02-14-local-llm-running",
+  "tests": {
+    "syntax": {
+      "passed": true
+    },
+    "dependencies": {
+      "passed": true
+    },
+    "startup": {
+      "result": "partial",
+      "passed": true
+    }
+  },
+  "timestamp": "2026-02-14T02:00:25.829366",
+  "overall": "passed"
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "topic": "Local LLM Running",
+    "keywords": [
+      "ollama",
+      "local llm",
+      "self-hosted ai"
+    ],
+    "interest_score": 88,
+    "source": "X trend analysis",
+    "feasibility": {
+      "feasible": false,
+      "score": 17.6,
+      "reasons": []
+    }
+  },
+  "app_idea": {
+    "name": "LocalMind",
+    "description": "Run LLMs locally with a clean web interface",
+    "features": [
+      "Model management",
+      "Chat interface",
+      "API endpoints"
+    ],
+    "tech_stack": [
+      "Python",
+      "Ollama",
+      "FastAPI",
+      "HTML/JS"
+    ],
+    "type": "web_app"
+  },
+  "project": {
+    "project_dir": "/home/dietpi/.openclaw/ws-trend-hunter/projects/2026-02-14-local-llm-running",
+    "project_name": "2026-02-14-local-llm-running",
+    "app_idea": {
+      "name": "LocalMind",
+      "description": "Run LLMs locally with a clean web interface",
+      "features": [
+        "Model management",
+        "Chat interface",
+        "API endpoints"
+      ],
+      "tech_stack": [
+        "Python",
+        "Ollama",
+        "FastAPI",
+        "HTML/JS"
+      ],
+      "type": "web_app"
+    }
+  },
+  "timestamp": "2026-02-14T02:00:25.782727"
+}
